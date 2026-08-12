@@ -1,6 +1,6 @@
 from itertools import permutations
 
-def cryptarithm(words,result):
+def crypt(words,result):
 
     letters=[]
     for word in words+[result]:
@@ -56,7 +56,7 @@ def cryptarithm(words,result):
 words=["send","more"]
 result="money"
 
-sols=cryptarithm(words,result)
+sols=crypt(words,result)
 print(f"There are {len(sols)} solutions showing the first one")
 
 
